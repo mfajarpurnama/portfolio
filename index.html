@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior:smooth;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap"rel="stylesheet"/>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #0a0a0a;
+      }
+      .barca-gradient {
+        background: linear-gradient(135deg, #1e3a8a, #7b1e3a);
+      }
+      .hover-scale:hover {
+        transform: scale(1.05);
+        transition: all 0.3s ease-in-out;
+      }
+    </style>
+  </head>
+  <body class="text-gray-100">
+    <!-- Navbar -->
+    <nav class="fixed w-full top-0 bg-[#1e3a8a]/90 backdrop-blur-md shadow-md z-50">
+      <div class="container mx-auto flex justify-between items-center p-4">
+        <a href="#home" class="text-3xl font-extrabold text-yellow-400 tracking-wide">Jayy</a>
+        <ul class="hidden md:flex space-x-8 text-lg font-medium">
+          <li><a href="#home" class="hover:text-yellow-400 transition">Home</a></li>
+          <li><a href="#about" class="hover:text-yellow-400 transition">Tentang</a></li>
+          <li><a href="#proyek" class="hover:text-yellow-400 transition">Proyek</a></li>
+          <li><a href="#contact" class="hover:text-yellow-400 transition">Kontak</a></li>
+        </ul>
+        <button id="hamburger-btn" class="md:hidden z-50 text-yellow-400">
+          <i data-lucide="menu" class="w-7 h-7"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- section-home -->
+    <section id="home" class="min-h-screen flex items-center justify-center barca-gradient pt-24">
+      <div class="container mx-auto flex flex-col-reverse md:flex-row items-center justify-between px-6 gap-10">
+        <div>
+          <h2 class="text-4xl md:text-6xl font-extrabold leading-tight text-yellow-400 mb-4">
+            Halo, saya <span class="text-white">Jayy</span>
+          </h2>
+          <p class="text-xl md:text-2xl mb-8 font-medium text-white/90">
+            <span id="typing-effect">Mahasigma</span>
+          </p>
+          <a
+            href="https://tailwindcss.com/docs/colors"
+            class="inline-block bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold shadow-lg hover:bg-white hover:text-blue-900 transition duration-300 hover-scale">
+            Lihat Profil Saya
+          </a>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <div class="relative w-72 h-72 md:w-96 md:h-96 flex items-center justify-center">
+            <img src="fcb_logo_PNG14.png" alt="FC Barcelona" class="w-full h-full object-contain" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section-abput -->
+    <section id="about" class="py-24 bg-[#0f172a] text-gray-100">
+      <div class="container mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-16 text-yellow-400">Tentang Saya</h3>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <img
+              src="soccer-fc-barcelona-logo-wallpaper-preview.jpg"alt="Tentang Saya" class="rounded-2xl shadow-2xl hover-scale"/>
+          </div>
+          <div>
+            <p class="text-lg leading-relaxed mb-6 text-gray-300">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis voluptate in odit dicta explicabo nihil! Cumque accusantium ad sint reiciendis quas vero, nisi accusamus temporibus maiores, aliquid dolorem fuga repellendus quis? Optio deserunt minus ratione omnis, possimus exercitationem magnam a. Maiores earum sequi praesentium consequuntur quis. Omnis ad corporis neque?
+            </p>
+            <p class="text-lg leading-relaxed mb-8 text-gray-300">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit laborum cumque quidem beatae nihil, nobis eligendi tempora ea. Natus, commodi?
+            </p>
+            <h4 class="text-2xl font-semibold mb-4 text-yellow-400">Posisi & Keahlian</h4>
+            <div class="flex flex-wrap gap-4">
+              <span class="bg-blue-900 text-yellow-300 px-4 py-2 rounded-full font-medium flex items-center gap-2"><i data-lucide="target" class="w-5 h-5"></i>Jungler</span>
+              <span class="bg-blue-900 text-yellow-300 px-4 py-2 rounded-full font-medium flex items-center gap-2"><i data-lucide="sword" class="w-5 h-5"></i>Exp Laner</span>
+              <span class="bg-blue-900 text-yellow-300 px-4 py-2 rounded-full font-medium flex items-center gap-2"><i data-lucide="shield" class="w-5 h-5"></i>Roamer</span>
+              <span class="bg-blue-900 text-yellow-300 px-4 py-2 rounded-full font-medium flex items-center gap-2"><i data-lucide="book" class="w-5 h-5"></i>Mid Laner</span>
+              <span class="bg-blue-900 text-yellow-300 px-4 py-2 rounded-full font-medium flex items-center gap-2"><i data-lucide="dollar-sign" class="w-5 h-5"></i>Gold Laner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- section proyek -->
+    <section id="proyek" class="py-24 barca-gradient">
+      <div class="container mx-auto px-6">
+        <h3 class="section-title text-3xl text-yellow-400 font-bold text-center mb-16" data-aos="fade-up">
+          Proyek Terbaru
+        </h3>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+           <!-- card1 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300" data-aos="flip-left">
+              <div class="relative">
+                <img src="copa.jpg" alt="Gambar Proyek 1" class="w-full h-52 object-cover">
+                <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <a href="#" class="inline-block bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold shadow-lg">Lihat Detail</a>
+                </div>
+              </div>
+              <div class="p-6">
+                <h4 class="text-2xl font-bold mb-2 text-black">Copa Del Rey</h4>
+                <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur repellendus adipisci provident aliquam, voluptas accusamus iste dolores odit perspiciatis voluptatibus accusantium. Earum voluptatem dolorum ex cum corrupti consectetur beatae sapiente officia quis facere saepe deleniti sequi obcaecati, omnis voluptas. Reiciendis aliquid ullam laudantium nesciunt beatae non minus velit praesentium dolor.</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-sm bg-orange-100 text-orange-700 px-3 py-1 rounded-full">Copa</span>
+                  <span class="text-sm bg-blue-100 text-blue-700 px-3 py-1 rounded-full">Ucl</span>
+                  <span class="text-sm bg-red-100 text-red-700 px-3 py-1 rounded-full">Laliga</span>
+                </div>
+              </div>
+            </div>
+          <!-- card2 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300" data-aos="flip-left">
+              <div class="relative">
+                <img src="ucl.jpg" alt="Gambar Proyek 1" class="w-full h-52 object-cover">
+                <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <a href="#" class="inline-block bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold shadow-lg">Lihat Detail</a>
+                </div>
+              </div>
+              <div class="p-6">
+                <h4 class="text-2xl font-bold mb-2 text-black">UEFA Champions League</h4>
+                <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur repellendus adipisci provident aliquam, voluptas accusamus iste dolores odit perspiciatis voluptatibus accusantium. Earum voluptatem dolorum ex cum corrupti consectetur beatae sapiente officia quis facere saepe deleniti sequi obcaecati, omnis voluptas. Reiciendis aliquid ullam laudantium nesciunt beatae non minus velit praesentium dolor.</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-sm bg-orange-100 text-orange-700 px-3 py-1 rounded-full">Copa</span>
+                  <span class="text-sm bg-blue-100 text-blue-700 px-3 py-1 rounded-full">Ucl</span>
+                  <span class="text-sm bg-red-100 text-red-700 px-3 py-1 rounded-full">Laliga</span>
+                </div>
+              </div>
+            </div>
+          <!-- card3 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300" data-aos="flip-left">
+              <div class="relative">
+                <img src="laliga.jpg" alt="Gambar Proyek 1" class="w-full h-52 object-cover">
+                <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <a href="#" class="inline-block bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold shadow-lg">Lihat Detail</a>
+                </div>
+              </div>
+              <div class="p-6">
+                <h4 class="text-2xl font-bold mb-2 text-black">Laliga</h4>
+                <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur repellendus adipisci provident aliquam, voluptas accusamus iste dolores odit perspiciatis voluptatibus accusantium. Earum voluptatem dolorum ex cum corrupti consectetur beatae sapiente officia quis facere saepe deleniti sequi obcaecati, omnis voluptas. Reiciendis aliquid ullam laudantium nesciunt beatae non minus velit praesentium dolor.</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="text-sm bg-orange-100 text-orange-700 px-3 py-1 rounded-full">Copa</span>
+                  <span class="text-sm bg-blue-100 text-blue-700 px-3 py-1 rounded-full">Ucl</span>
+                  <span class="text-sm bg-red-100 text-red-700 px-3 py-1 rounded-full">Laliga</span>
+                </div>
+              </div>
+            </div>
+         </div>
+      </div>
+    </section>
+    <!-- section-kontak -->
+    <section id="contact" class="py-24 bg-gradient-to-br from-blue-900 to-red-800 text-white">
+      <div class="container mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-16 text-yellow-400">Hubungi Saya</h3>
+        <div
+          class="max-w-2xl mx-auto bg-white/10 backdrop-blur-lg rounded-2xl shadow-xl p-8 md:p-12 border border-yellow-400/30">
+          <form class="space-y-6">
+            <div class="relative">
+              <i data-lucide="user" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-yellow-300"></i>
+              <input type="text"placeholder="Nama Lengkap"class="w-full p-4 pl-12 bg-transparent border border-yellow-400/50 rounded-lg focus:ring-2 focus:ring-yellow-400 outline-none text-white placeholder-gray-300 transition"/>
+            </div>
+            <div class="relative">
+              <i data-lucide="mail" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-yellow-300"></i>
+              <input type="email"placeholder="Alamat Email"class="w-full p-4 pl-12 bg-transparent border border-yellow-400/50 rounded-lg focus:ring-2 focus:ring-yellow-400 outline-none text-white placeholder-gray-300 transition"/>
+            </div>
+            <div class="relative">
+              <i data-lucide="message-square" class="absolute left-4 top-6 -translate-y-1/2 w-5 h-5 text-yellow-300"></i>
+              <textarea placeholder="Pesan Anda"class="w-full p-4 pl-12 bg-transparent border border-yellow-400/50 rounded-lg focus:ring-2 focus:ring-yellow-400 outline-none text-white placeholder-gray-300 h-40 transition"></textarea>
+            </div>
+            <button
+              class="w-full flex items-center justify-center gap-2 bg-yellow-400 text-blue-900 py-4 rounded-lg font-bold hover:bg-white hover:text-blue-900 transition duration-300 shadow-lg hover-scale">
+              Kirim Pesan <i data-lucide="send" class="w-5 h-5"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+     <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto py-8 px-6 text-center">
+          <div class="flex justify-center space-x-6 mb-6">
+            <a href="#" class="hover:text-yellow-400 transition"><i data-lucide="linkedin" class="w-7 h-7"></i></a>
+            <a href="#" class="hover:text-yellow-400 transition"><i data-lucide="github" class="w-7 h-7"></i></a>
+            <a href="#" class="hover:text-yellow-400 transition"><i data-lucide="instagram" class="w-7 h-7"></i></a>
+          </div>
+          <p>&copy; 2025 FC Barcelona. Dibuat dengan santuy di Kelas Reguler Himasi.</p>
+        </div>
+      </footer>
+
+    <!-- Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000, // durasi animasi
+        once: true, // animasi hanya terjadi sekali
+      });
+    </script>
+    <script>
+      lucide.createIcons();
+
+      const typingElement = document.getElementById('typing-effect');
+      const roles = ['Jungler', 'Exp Laner', 'Roamer', 'Mid Laner', 'Gold Laner'];
+      let roleIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+
+      function type() {
+        const currentRole = roles[roleIndex];
+        let displayText = isDeleting
+          ? currentRole.substring(0, charIndex--)
+          : currentRole.substring(0, charIndex++);
+
+        typingElement.textContent = displayText;
+        typingElement.style.borderRight = '3px solid #FFD700';
+
+        let typeSpeed = isDeleting ? 100 : 200;
+        if (!isDeleting && charIndex === currentRole.length) {
+          typeSpeed = 1500;
+          isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+          isDeleting = false;
+          roleIndex = (roleIndex + 1) % roles.length;
+        }
+
+        setTimeout(type, typeSpeed);
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        if (typingElement) type();
+      });
+    </script>
+  </body>
+</html>
